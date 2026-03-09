@@ -1,0 +1,49 @@
+﻿@model TalentTrack_Pro.Models.EmployeeDashboardStats
+@{
+    ViewData["Title"] = "Admin Dashboard";
+}
+<section>
+    <div class="layout-container">
+        <h1>Welcome @User.Identity.Name</h1>
+        <div class="box-container container-fluid gap-2">
+            <div class="row">
+                <div class="col-12 col-sm-6 col-md-6 col-lg-3 my-2">
+                    <a asp-controller="Dashboard" asp-action="Employee" style="text-decoration: none;">
+                        <div class="detail-box rounded-12 bg-primary p-5 d-flex flex-column align-items-center justify-content-center dashboard-card">
+                            <img src="/images/users.svg" width="50" height="50" alt="users"/>
+                            <h2 class="text-white fs-3 fw-medium text-center">Total Users</h2>
+                            <span class="fs-3 text-white fw-medium">@Model.TotalEmployees</span>
+                        </div>
+                    </a>
+                </div> 
+                <div class="col-12 col-sm-6 col-md-6 col-lg-3 my-2">
+                    <a asp-controller="Dashboard" asp-action="ActiveEmployees" style="text-decoration: none;">
+                        <div class="detail-box rounded-12 bg-success p-5 d-flex flex-column align-items-center justify-content-center dashboard-card">
+                            <img src="/images/users.svg" width="50" height="50" alt="users" />
+                            <h2 class="text-white fs-3 fw-medium text-center">Active Users</h2>
+                            <span class="fs-3 text-white fw-medium">@Model.ActiveEmployees</span>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-12 col-sm-6 col-md-6 col-lg-3 my-2">
+                    <a asp-controller="Dashboard" asp-action="Department" style="text-decoration: none;">
+                        <div class="detail-box rounded-12 bg-primary p-5 d-flex flex-column align-items-center justify-content-center dashboard-card">
+                            <img src="/images/department.svg" width="50" height="50" alt="department" />
+                            <h2 class="text-white fs-3 fw-medium text-center">Total Department</h2>
+                            <span class="fs-3 text-white fw-medium">@Model.TotalDepartments</span>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-12 col-sm-6 col-md-6 col-lg-3 my-2">
+                    <a asp-controller="Dashboard" asp-action="ActiveDepartments" style="text-decoration: none;">
+                        <div class="detail-box rounded-12 bg-success p-5 d-flex flex-column align-items-center justify-content-center dashboard-card">
+                            <img src="/images/department.svg" width="50" height="50" alt="department" />
+                            <h2 class="text-white fs-3 fw-medium text-center">Active Department</h2>
+                            <span class="fs-3 text-white fw-medium">@Model.ActiveDepartments</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

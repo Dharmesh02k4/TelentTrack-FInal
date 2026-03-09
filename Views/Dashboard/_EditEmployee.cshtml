@@ -1,0 +1,119 @@
+@model TalentTrack_Pro.Models.Employee
+
+<div class="modal-header border-bottom d-flex justify-content-between">
+    <h5 class="modal-title fw-bold">Edit Employee</h5>
+    <button type="button" class="btn-close" onclick="closeEditModal()" aria-label="Close"></button>
+</div>
+
+<div class="modal-body p-4">
+    @using (Html.BeginForm("UpdateEmployee", "Dashboard", FormMethod.Post, new { id = "editEmployeeForm", @class = "w-100" }))
+    {
+        @Html.HiddenFor(m => m.EmployeeId, new { id = "EditEmployeeId" })
+
+        <!-- Row 1: First Name & Last Name -->
+        <div class="row mb-3">
+            <div class="col-md-6">
+                <div class="form-group mb-2">
+                    <label class="form-label mb-1" for="EditFirstName">First Name</label><span style="color: red; margin-left: 2px;">*</span>
+                    @Html.TextBoxFor(m => m.FirstName, new { @class = "form-control", id = "EditFirstName", placeholder = "Enter first name", oninput = "validateEditFirstName()" })
+                    <span id="editFirstNameError" class="text-danger"></span>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="form-group mb-2">
+                    <label class="form-label mb-1" for="EditLastName">Last Name</label><span style="color: red; margin-left: 2px;">*</span>
+                    @Html.TextBoxFor(m => m.LastName, new { @class = "form-control", id = "EditLastName", placeholder = "Enter last name", oninput = "validateEditLastName()" })
+                    <span id="editLastNameError" class="text-danger"></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Row 2: Email & Phone -->
+        <div class="row mb-3">
+            <div class="col-md-6">
+                <div class="form-group mb-2">
+                    <label class="form-label mb-1" for="EditEmail">Email</label><span style="color: red; margin-left: 2px;">*</span>
+                    @Html.TextBoxFor(m => m.Email, new { @class = "form-control", id = "EditEmail", placeholder = "Enter email address", oninput = "validateEditEmail()" })
+                    <span id="editEmailError" class="text-danger"></span>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="form-group mb-2">
+                    <label class="form-label mb-1" for="EditPhoneNumber">Mobile Number</label><span style="color: red; margin-left: 2px;">*</span>
+                    @Html.TextBoxFor(m => m.PhoneNumber, new { @class = "form-control", id = "EditPhoneNumber", placeholder = "Enter mobile number", oninput = "validateEditPhone()" })
+                    <span id="editPhoneError" class="text-danger"></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Row 3: Join Date & Department -->
+        <div class="row mb-3">
+            <div class="col-md-6">
+                <div class="form-group mb-2">
+                    <label class="form-label mb-1" for="EditJoinDate">Date of Joining</label><span style="color: red; margin-left: 2px;">*</span>
+                    <input type="date" name="JoinDate" id="EditJoinDate" class="form-control" oninput="validateEditJoinDate()" />
+                    <span id="editJoinDateError" class="text-danger"></span>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="form-group mb-2">
+                    <label class="mb-1" for="EditDepartmentId">Department</label><span style="color: red; margin-left: 2px;">*</span>
+                    @Html.DropDownListFor(m => m.DepartmentId,
+                        new SelectList(ViewBag.Departments ?? Enumerable.Empty<TalentTrack_Pro.Models.Department>(), "DepartmentId", "DepartmentName"),
+                        "Select Department...",
+                        new { @class = "form-select", id = "EditDepartmentId", onchange = "validateEditDepartment()" })
+                    <span id="editDepartmentError" class="text-danger"></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Row 4: State & City -->
+        <div class="row mb-3">
+            <div class="col-md-6">
+                <div class="form-group mb-2">
+                    <label class="mb-1" for="EditStateId">State</label><span style="color: red; margin-left: 2px;">*</span>
+                    <select id="EditStateId" name="StateId" class="form-select" onchange="onEditStateChange()">
+                        <option value="">Select State...</option>
+                    </select>
+                    <span id="editStateError" class="text-danger"></span>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="form-group mb-2">
+                    <label class="mb-1" for="EditCityId">City</label><span style="color: red; margin-left: 2px;">*</span>
+                    <select id="EditCityId" name="CityId" class="form-select" onchange="validateEditCity()">
+                        <option value="">Select City...</option>
+                    </select>
+                    <span id="editCityError" class="text-danger"></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Row 5: Skill & Status -->
+        <div class="row mb-3">
+            <div class="col-md-6 ">
+                <div class="form-group mb-2">
+                    <label class="mb-1" for="EditSkillIds">Skill</label><span style="color: red; margin-left: 2px;">*</span>
+                    <select id="EditSkillIds" name="SkillIds" class="selectpicker form-control p-0" multiple data-live-search="true" title="Select skills..." onchange="validateEditSkill()">
+                    </select>
+                    <span id="editSkillError" class="text-danger"></span>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="form-group mb-2">
+                    <label>Status</label>
+                    <div class="form-check form-switch mt-2">
+                        @Html.CheckBoxFor(m => m.IsActive, new { @class = "form-check-input", role = "switch", id = "EditIsActiveSwitch" })
+                        <label class="form-check-label" for="EditIsActiveSwitch" id="editStatusLabel">Active</label>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Buttons -->
+        <div class="d-flex justify-content-end gap-2 mt-4 pt-3 border-top">
+            <button type="submit" class="btn btn-primary px-4">Update Now</button>
+            <button type="button" class="btn btn-outline-info px-4" onclick="restoreDefault()">Restore Default</button>
+        </div>
+    }
+</div>

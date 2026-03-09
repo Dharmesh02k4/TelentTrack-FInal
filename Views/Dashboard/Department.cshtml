@@ -1,0 +1,243 @@
+﻿@model List<TalentTrack_Pro.Models.Department>;
+@{
+    ViewData["Title"] = "Department";
+}
+
+<link rel="stylesheet" href="https://cdn.datatables.net/1.13.6/css/dataTables.bootstrap5.min.css" />
+<link rel="stylesheet" href="~/css/datatable.css" />
+<link rel="stylesheet" href="~/css/employee-modal.css" />
+
+<section>
+    <div class="layout-container mb-2">
+        @if (TempData["SuccessMessage"] != null)
+        {
+            <div class="alert alert-success alert-dismissible fade show rounded-12 shadow-sm border-0" role="alert">
+                <i class="bi bi-check-circle-fill me-2"></i> @TempData["SuccessMessage"]
+                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+            </div>
+        }
+        @if (TempData["ErrorMessage"] != null)
+        {
+            <div class="alert alert-danger alert-dismissible fade show rounded-12 shadow-sm border-0" role="alert">
+                <i class="bi bi-exclamation-triangle-fill me-2"></i> @TempData["ErrorMessage"]
+                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+            </div>
+        }
+    </div>
+
+    <div class="layout-container mb-10">
+        <div class="d-flex justify-content-between w-100">
+            <h4 class="mb-3">Department Management</h4>
+            <button class="btn btn-outline-primary" onclick="openDepartmentModal()">+ Add Department</button>
+        </div>
+
+        <!-- DataTable -->
+        <div class="card shadow employee-table-card mt-3">
+            <div class="card-body p-0">
+                <div class="table-responsive">
+                    <table id="departmentTable" class="table mb-0" style="width:100%">
+                        <thead>
+                            <tr>
+                                <th class="text-center align-middle">#</th>
+                                <th class="text-center align-middle">Department Name</th>
+                                <th class="text-center align-middle">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @if (Model != null && Model.Any())
+                            {
+                                int i = 1;
+                                foreach (var dept in Model)
+                                {
+                                    <tr class="hover-action-row">
+                                        <td class="text-center align-middle">
+                                            @i
+                                            <div class="action-buttons-center">
+                                                <button class="btn-icon edit-btn" title="Edit" onclick="editDepartment(@dept.DepartmentId)">
+                                                    <img src="~/images/edit.svg" alt="Edit" width="20" height="20" style="filter: invert(40%) sepia(80%) saturate(2000%) hue-rotate(200deg) brightness(95%) contrast(90%);" />
+                                                </button>
+                                                <a class="btn-icon delete-btn" title="Delete" href="/Dashboard/DeleteDepartment?id=@dept.DepartmentId" onclick="return confirm('Are you sure you want to delete this department?')">
+                                                    <img src="~/images/delete.svg" alt="Delete" width="20" height="20" style="filter: invert(30%) sepia(85%) saturate(3000%) hue-rotate(340deg) brightness(90%) contrast(95%);" />
+                                                </a>
+                                            </div>
+                                        </td>
+                                        <td class="text-center align-middle">@dept.DepartmentName</td>
+                                        <td class="text-center align-middle">
+                                            @(dept.IsActive ? "Active" : "Inactive")
+                                        </td>
+                                    </tr>
+                                    i++;
+                                }
+                            }
+                            else
+                            {
+                                <tr>
+                                    <td colspan="3" class="text-center text-muted align-middle">No departments found.</td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Backdrop (shared) -->
+<div id="modalBackdrop" class="modal-backdrop-blur"></div>
+
+<!-- Add Department Modal -->
+<div id="deptAddModal" class="employee-modal">
+    @await Html.PartialAsync("_AddDepartment", new TalentTrack_Pro.Models.Department { IsActive = true })
+</div>
+
+<!-- Edit Department Modal -->
+<div id="deptEditModal" class="employee-modal">
+    @await Html.PartialAsync("_EditDepartment", new TalentTrack_Pro.Models.Department())
+</div>
+
+@section Scripts {
+    <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+    <script src="https://cdn.datatables.net/1.13.6/js/dataTables.bootstrap5.min.js"></script>
+    <script src="~/js/datatable.js"></script>
+    <script>
+        // DataTable init
+        $(document).ready(function() {
+            $('#departmentTable').DataTable({
+                "pageLength": 10,
+                "ordering": true,
+                "info": true,
+                "lengthChange": true,
+                "searching": true,
+                "language": { "search": "Filter records:" }
+            });
+
+            // Auto-dismiss alerts
+            setTimeout(function () {
+                $(".alert").fadeOut(1000, function () { $(this).remove(); });
+            }, 5000);
+        });
+
+        // --- Add Modal ---
+        function openDepartmentModal() {
+            var form = document.getElementById('departmentForm');
+            if (form) {
+                form.reset();
+                $('#DepartmentId').val('0');
+                $(form).find('.is-invalid').removeClass('is-invalid');
+                $(form).find('.is-valid').removeClass('is-valid');
+                $(form).find('.text-danger').text('');
+                $('#DeptIsActiveSwitch').prop('checked', true);
+                $('#deptStatusLabel').text('Active');
+            }
+            $('#modalBackdrop').addClass('show');
+            $('#deptAddModal').addClass('show');
+            $('body').css('overflow', 'hidden');
+        }
+
+        function closeDepartmentModal() {
+            $('#modalBackdrop').removeClass('show');
+            $('#deptAddModal').removeClass('show');
+            $('body').css('overflow', '');
+        }
+
+        // --- Edit Modal ---
+        let currentDeptBackup = null;
+
+        function openEditDeptModal() {
+            $('#modalBackdrop').addClass('show');
+            $('#deptEditModal').addClass('show');
+            $('body').css('overflow', 'hidden');
+        }
+
+        function closeEditDeptModal() {
+            $('#modalBackdrop').removeClass('show');
+            $('#deptEditModal').removeClass('show');
+            $('body').css('overflow', '');
+        }
+
+        function editDepartment(id) {
+            $.ajax({
+                url: '/Dashboard/GetDepartmentById',
+                type: 'GET',
+                data: { id: id },
+                success: function (data) {
+                    currentDeptBackup = data;
+                    populateEditDeptForm(data);
+                    openEditDeptModal();
+                },
+                error: function () {
+                    alert("Failed to fetch department details.");
+                }
+            });
+        }
+
+        function restoreDeptDefault() {
+            if (currentDeptBackup) {
+                populateEditDeptForm(currentDeptBackup);
+            }
+        }
+
+        function populateEditDeptForm(data) {
+            $('#EditDepartmentId').val(data.departmentId);
+            $('#EditDepartmentName').val(data.departmentName).removeClass('is-invalid is-valid');
+            $('#EditDeptIsActiveSwitch').prop('checked', data.isActive);
+            $('#editDeptStatusLabel').text(data.isActive ? 'Active' : 'Inactive');
+            $('#editDepartmentForm').find('.text-danger').text('');
+        }
+
+        // --- Validation ---
+        function validateDepartmentName() {
+            var name = $('#DepartmentName').val();
+            if (name.trim() === '') {
+                $('#departmentNameError').text('Department Name is required');
+                $('#DepartmentName').addClass('is-invalid').removeClass('is-valid');
+                return false;
+            } else {
+                $('#departmentNameError').text('');
+                $('#DepartmentName').removeClass('is-invalid').addClass('is-valid');
+                return true;
+            }
+        }
+
+        function validateEditDeptName() {
+            var name = $('#EditDepartmentName').val();
+            if (name.trim() === '') {
+                $('#editDeptNameError').text('Department Name is required');
+                $('#EditDepartmentName').addClass('is-invalid').removeClass('is-valid');
+                return false;
+            } else {
+                $('#editDeptNameError').text('');
+                $('#EditDepartmentName').removeClass('is-invalid').addClass('is-valid');
+                return true;
+            }
+        }
+
+        // Form submit validation
+        $('#departmentForm').submit(function(e) {
+            if (!validateDepartmentName()) e.preventDefault();
+        });
+
+        $('#editDepartmentForm').submit(function(e) {
+            if (!validateEditDeptName()) e.preventDefault();
+        });
+
+        // Status toggle - Add form
+        $('#DeptIsActiveSwitch').on('change', function() {
+            $('#deptStatusLabel').text(this.checked ? 'Active' : 'Inactive');
+        });
+
+        // Status toggle - Edit form
+        $('#EditDeptIsActiveSwitch').on('change', function() {
+            $('#editDeptStatusLabel').text(this.checked ? 'Active' : 'Inactive');
+        });
+
+        // Escape key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeDepartmentModal();
+                closeEditDeptModal();
+            }
+        });
+    </script>
+}

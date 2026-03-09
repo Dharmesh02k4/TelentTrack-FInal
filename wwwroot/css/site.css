@@ -1,0 +1,123 @@
+html {
+  font-size: 14px;
+  scroll-behavior: smooth;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus,
+.btn:active:focus,
+.btn-link.nav-link:focus,
+.form-control:focus,
+.form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+
+.form-floating>.form-control-plaintext::placeholder,
+.form-floating>.form-control::placeholder {
+  color: var(--bs-secondary-color);
+  text-align: end;
+}
+
+.form-floating>.form-control-plaintext:focus::placeholder,
+.form-floating>.form-control:focus::placeholder {
+  text-align: start;
+}
+
+.glass-effect {
+  background: rgba(255, 255, 255, 0.15);
+  /* transparent background */
+  backdrop-filter: blur(10px);
+  /* glass blur effect */
+  -webkit-backdrop-filter: blur(10px);
+  /*    border-radius: 12px;*/
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1), 0 8px 20px rgba(0, 0, 0, 0.1), 0 0 15px rgba(0, 0, 0, 0.1);
+  /* shadow on all sides */
+
+  /*    padding: 20px;*/
+}
+
+.sidebar .nav {
+  margin-top: 10px;
+}
+
+.sidebar .nav-item .active-tab {
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+.sidebar .nav li:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+}
+
+/* Active tab highlight */
+.sidebar .nav li.active {
+  background-color: rgba(255, 255, 255, 0.25);
+  border-radius: 10px;
+}
+
+.log-out {
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 15px 10px;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+/* Layout fix: offset for fixed header and sidebar */
+.main-wrapper {
+  padding-top: 70px;
+  /* height of the fixed header navbar */
+  margin-left: 240px;
+  /* width of the fixed sidebar */
+  min-height: 100vh;
+  overflow-x: auto;
+  /* prevent wide tables/content from breaking the layout */
+}
+
+.detail-box {
+  width: 100%;
+  height: 180px;
+  margin: 20px 0px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1), 0 8px 20px rgba(0, 0, 0, 0.1), 0 0 15px rgba(0, 0, 0, 0.1);
+  /* shadow on all sides */
+}
+
+.bg-primary-light {
+  background-color: #e7f1ff;
+}
+
+.dashboard-card {
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+
+section {
+  padding: 50px 0px;
+}
+
+.layout-container {
+  width: 100%;
+  max-width: 1200px;
+}

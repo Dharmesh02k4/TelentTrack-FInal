@@ -1,0 +1,119 @@
+@model TalentTrack_Pro.Models.Employee
+
+<div class="modal-header border-bottom d-flex justify-content-between">
+    <h5 class="modal-title fw-bold">Add Employee</h5>
+    <button type="button" class="btn-close" onclick="closeEmployeeModal()" aria-label="Close"></button>
+</div>
+
+<div class="modal-body p-4">
+    @using (Html.BeginForm("Employee", "Dashboard", FormMethod.Post, new { id = "employeeForm", @class = "w-100" }))
+    {
+        @Html.HiddenFor(m => m.EmployeeId)
+
+        <!-- Row 1: First Name & Last Name -->
+        <div class="row mb-3">
+            <div class="col-md-6">
+                <div class="form-group mb-2">
+                    <label class="form-label mb-1" for="FirstName">First Name</label><span style="color: red; margin-left: 2px;">*</span>
+                    @Html.TextBoxFor(m => m.FirstName, new { @class = "form-control", placeholder = "Enter first name", oninput = "validateFirstName()" })
+                    <span id="firstNameError" class="text-danger"></span>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="form-group mb-2">
+                    <label class="form-label mb-1" for="LastName">Last Name</label><span style="color: red; margin-left: 2px;">*</span>
+                    @Html.TextBoxFor(m => m.LastName, new { @class = "form-control", placeholder = "Enter last name", oninput = "validateLastName()" })
+                    <span id="lastNameError" class="text-danger"></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Row 2: Email & Phone -->
+        <div class="row mb-3">
+            <div class="col-md-6">
+                <div class="form-group mb-2">
+                    <label class="form-label mb-1" for="Email">Email</label><span style="color: red; margin-left: 2px;">*</span>
+                    @Html.TextBoxFor(m => m.Email, new { @class = "form-control", placeholder = "Enter email address", oninput = "validateEmployeeEmail()" })
+                    <span id="empEmailError" class="text-danger"></span>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="form-group mb-2">
+                    <label class="form-label mb-1" for="PhoneNumber">Mobile Number</label><span style="color: red; margin-left: 2px;">*</span>
+                    @Html.TextBoxFor(m => m.PhoneNumber, new { @class = "form-control", placeholder = "Enter mobile number", oninput = "validatePhone()" })
+                    <span id="phoneError" class="text-danger"></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Row 3: Join Date & Department -->
+        <div class="row mb-3">
+            <div class="col-md-6">
+                <div class="form-group mb-2">
+                    <label class="form-label mb-1" for="JoinDate">Date of Joining</label><span style="color: red; margin-left: 2px;">*</span>
+                    <input type="date" name="JoinDate" id="JoinDate" class="form-control" value="@DateTime.Now.ToString("yyyy-MM-dd")" oninput="validateJoinDate()" />
+                    <span id="joinDateError" class="text-danger"></span>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="form-group mb-2">
+                    <label class="mb-1" for="DepartmentId">Department</label><span style="color: red; margin-left: 2px;">*</span>
+                    @Html.DropDownListFor(m => m.DepartmentId,
+                        new SelectList(ViewBag.Departments ?? Enumerable.Empty<TalentTrack_Pro.Models.Department>(), "DepartmentId", "DepartmentName"),
+                        "Select Department...",
+                        new { @class = "form-select", onchange = "validateDepartment()" })
+                    <span id="departmentError" class="text-danger"></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Row 4: State & City -->
+        <div class="row mb-3">
+            <div class="col-md-6">
+                <div class="form-group mb-2">
+                    <label class="mb-1" for="StateId">State</label><span style="color: red; margin-left: 2px;">*</span>
+                    <select id="StateId" name="StateId" class="form-select" onchange="onStateChange()">
+                        <option value="">Select State...</option>
+                    </select>
+                    <span id="stateError" class="text-danger"></span>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="form-group mb-2">
+                    <label class="mb-1" for="CityId">City</label><span style="color: red; margin-left: 2px;">*</span>
+                    <select id="CityId" name="CityId" class="form-select" disabled title="Please select state first" onchange="validateCity()">
+                        <option value="">Select City...</option>
+                    </select>
+                    <span id="cityError" class="text-danger"></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Row 5: Skill & Status -->
+        <div class="row mb-3">
+            <div class="col-md-6">
+                <div class="form-group mb-2">
+                    <label class="mb-1" for="SkillIds">Skills</label><span style="color: red; margin-left: 2px;">*</span>
+                    <select id="SkillIds" name="SkillIds" class="selectpicker form-control p-0" multiple data-live-search="true" title="Select skills..." onchange="validateSkill()">
+                    </select>
+                    <span id="skillError" class="text-danger"></span>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="form-group mb-2">
+                    <label>Status</label>
+                    <div class="form-check form-switch mt-2 d-flex align-items-center gap-1">
+                        @Html.CheckBoxFor(m => m.IsActive, new { @class = "form-check-input", role = "switch" ,id = "IsActiveSwitch" })
+                        <label class="form-check-label" for="IsActiveSwitch" id="statusLabel">Active</label>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Buttons -->
+        <div class="d-flex justify-content-end gap-2 mt-4 pt-3 border-top">
+            <button type="submit" class="btn btn-primary px-4">Save</button>
+            <button type="button" class="btn btn-outline-secondary px-4" onclick="closeEmployeeModal()">Cancel</button>
+        </div>
+    }
+</div>

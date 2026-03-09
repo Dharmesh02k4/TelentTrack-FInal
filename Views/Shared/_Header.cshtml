@@ -1,0 +1,23 @@
+﻿<nav class="navbar navbar-dark bg-primary px-3 glass-effect fixed-top z-1 navbar-responsive" style="display: flex; justify-content: space-between; align-items: center; height: 60px;">
+    <!-- Hamburger Button (Mobile/Tablet) -->
+    <button class="hamburger-btn" id="hamburgerBtn" type="button" style="flex-shrink: 0;">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <!-- Brand Section -->
+    <div class="navbar-brand-section" style="flex: 1; display: flex; align-items: center; gap: 12px; justify-content: flex-start;">
+        <img src="~/images/new logo.png" alt="logo" width="40" height="40" class="navbar-logo" />
+        <h2 class="text-white mb-0 navbar-title">TelentTrack Pro</h2>
+    </div>
+
+    <!-- Info Section -->
+    <div class="navbar-info-section" style="display: flex; align-items: center; gap: 15px; flex-shrink: 0;">
+        <div class="user-info d-flex align-items-center" style="display: flex; align-items: center; gap: 8px;">
+            <img src="~/images/user.png" alt="user" width="24" height="24" />
+            <span class="text-white navbar-username">@User.Identity.Name</span>
+        </div>
+        <a asp-controller="Login" asp-action="Logout" class="text-white navbar-logout" style="text-decoration: none; font-size: 14px;">Logout</a>
+    </div>
+</nav>

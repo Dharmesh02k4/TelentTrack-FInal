@@ -1,0 +1,316 @@
+/* ============================================
+   DataTable Custom Styles - Light Theme
+   ============================================ */
+
+/* ===== Card container ===== */
+.employee-table-card {
+    max-width: 100%;
+    overflow: hidden;
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+}
+
+/* ===== Table base ===== */
+#employeeTable {
+    background-color: #ffffff;
+    color: #2d3748;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin-bottom: 0 !important;
+}
+
+/* ===== Header ===== */
+#employeeTable thead th,
+#activeEmployeeTable thead th {
+    background-color: #f7fafc !important;
+    color: #4a5568 !important;
+    font-weight: 600;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 16px 20px !important;
+    border-bottom: 2px solid #e2e8f0 !important;
+    border-top: none !important;
+    white-space: nowrap;
+}
+
+/* ===== Body cells ===== */
+#employeeTable tbody td,
+#activeEmployeeTable tbody td {
+    padding: 14px 20px !important;
+    border-bottom: 1px solid #edf2f7 !important;
+    border-top: none !important;
+    color: #2d3748;
+    font-size: 14px;
+    vertical-align: middle;
+    white-space: nowrap;
+    background-color: transparent !important;
+}
+
+/* ===== Truncation for long text (e.g. Skills) ===== */
+.truncate-cell {
+    max-width: 150px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+/* ===== Row styles ===== */
+#employeeTable tbody tr,
+#activeEmployeeTable tbody tr {
+    background-color: #ffffff !important;
+    transition: background-color 0.2s ease;
+}
+
+#employeeTable tbody tr:nth-child(even),
+#activeEmployeeTable tbody tr:nth-child(even) {
+    background-color: #f7fafc !important;
+}
+
+#employeeTable tbody tr:hover,
+#activeEmployeeTable tbody tr:hover {
+    background-color: #edf2f7 !important;
+}
+
+/* Remove last row bottom border */
+#employeeTable tbody tr:last-child td,
+#activeEmployeeTable tbody tr:last-child td {
+    border-bottom: none !important;
+}
+
+/* ===== DataTables wrapper (controls area) ===== */
+.dataTables_wrapper {
+    width: 100%;
+    background-color: #ffffff;
+    padding: 16px 20px;
+    color: #4a5568;
+    border-radius: 12px;
+}
+
+/* Fix DataTables scroll head width calculation */
+.dataTables_scrollHeadInner,
+.dataTables_scrollHeadInner table {
+    width: 100% !important;
+}
+
+/* Top controls (length + search) */
+.dataTables_wrapper .dataTables_length,
+.dataTables_wrapper .dataTables_filter {
+    color: #4a5568;
+    margin-bottom: 12px;
+}
+
+.dataTables_wrapper .dataTables_length label,
+.dataTables_wrapper .dataTables_filter label {
+    color: #4a5568;
+    font-size: 14px;
+}
+
+/* Select dropdown - fix double arrows */
+.dataTables_wrapper .dataTables_length select,
+.dataTables_wrapper .dataTables_length select.form-select {
+    background-color: #ffffff;
+    color: #2d3748;
+    border: 1px solid #cbd5e0;
+    border-radius: 6px;
+    padding: 4px 28px 4px 8px;
+    margin: 0 6px;
+    outline: none;
+    min-width: 60px;
+    font-size: 14px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%234a5568' d='M6 8L1 3h10z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 8px center;
+    background-size: 12px;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+}
+
+.dataTables_wrapper .dataTables_length select:focus {
+    border-color: #4a90d9;
+    box-shadow: 0 0 0 2px rgba(74, 144, 217, 0.25);
+}
+
+/* Search input */
+.dataTables_wrapper .dataTables_filter input {
+    background-color: #ffffff;
+    color: #2d3748;
+    border: 1px solid #cbd5e0;
+    border-radius: 6px;
+    padding: 8px 14px;
+    margin-left: 8px;
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+.dataTables_wrapper .dataTables_filter input:focus {
+    border-color: #4a90d9;
+    box-shadow: 0 0 0 2px rgba(74, 144, 217, 0.25);
+}
+
+.dataTables_wrapper .dataTables_filter input::placeholder {
+    color: #a0aec0;
+}
+
+/* Bottom controls (info + pagination) */
+.dataTables_wrapper .dataTables_info {
+    color: #718096;
+    font-size: 13px;
+    padding-top: 14px;
+}
+
+/* Pagination - strip outer wrapper, style inner .page-link only */
+.dataTables_wrapper .dataTables_paginate {
+    padding-top: 14px;
+}
+
+/* Remove all visual styling from the outer paginate_button wrapper */
+.dataTables_wrapper .dataTables_paginate .paginate_button {
+    background: none !important;
+    border: none !important;
+    padding: 0 !important;
+    margin: 0 2px !important;
+    box-shadow: none !important;
+}
+
+/* Style only the inner .page-link */
+.dataTables_wrapper .dataTables_paginate .page-link {
+    color: #4a5568;
+    background: transparent;
+    border: 1px solid #cbd5e0;
+    border-radius: 4px;
+    padding: 4px 10px;
+    font-size: 13px;
+    line-height: 1.5;
+    transition: all 0.2s ease;
+}
+
+.dataTables_wrapper .dataTables_paginate .page-link:hover {
+    background-color: #edf2f7;
+    color: #2d3748;
+    border-color: #4a90d9;
+}
+
+.dataTables_wrapper .dataTables_paginate .page-item.active .page-link {
+    background-color: #4a90d9;
+    color: #ffffff;
+    border-color: #4a90d9;
+    font-weight: 600;
+}
+
+.dataTables_wrapper .dataTables_paginate .page-item.disabled .page-link {
+    color: #cbd5e0;
+    border-color: #e2e8f0;
+    cursor: not-allowed;
+}
+
+/* ===== Badge styling ===== */
+#employeeTable .badge.bg-success {
+    background-color: #28a745 !important;
+    padding: 5px 12px;
+    font-size: 12px;
+    border-radius: 20px;
+}
+
+#employeeTable .badge.bg-danger {
+    background-color: #dc3545 !important;
+    padding: 5px 12px;
+    font-size: 12px;
+    border-radius: 20px;
+}
+
+/* ===== Sorting icon color ===== */
+table.dataTable thead .sorting::before,
+table.dataTable thead .sorting::after,
+table.dataTable thead .sorting_asc::before,
+table.dataTable thead .sorting_asc::after,
+table.dataTable thead .sorting_desc::before,
+table.dataTable thead .sorting_desc::after {
+    color: #a0aec0 !important;
+    opacity: 0.7;
+}
+
+/* ===== Hover Actions ===== */
+.hover-action-row {
+    position: relative;
+    cursor: default;
+    /* Force row to establish a positioning context for absolute children */
+    transform: scale(1);
+}
+
+.hover-action-row td {
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.hover-action-row:hover td {
+    background-color: #f1f5f9 !important;
+    color: transparent !important;
+}
+
+.action-buttons-center {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    transform: translateY(-50%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.2s ease;
+    z-index: 9999;
+}
+
+.hover-action-row:hover .action-buttons-center {
+    opacity: 1;
+    visibility: visible;
+}
+
+.btn-icon {
+    background: #ffffff;
+    border: 1px solid #cbd5e0;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.btn-icon:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
+}
+
+.btn-icon.edit-btn:hover {
+    border-color: #0d6efd;
+    background-color: rgba(13, 110, 253, 0.05);
+}
+
+.btn-icon.delete-btn:hover {
+    border-color: #dc3545;
+    background-color: rgba(220, 53, 69, 0.05);
+}
+
+/* Ensure centering */
+#employeeTable th.text-center,
+#employeeTable td.text-center,
+#departmentTable th.text-center,
+#departmentTable td.text-center {
+    text-align: center !important;
+}
+
+#employeeTable th.align-middle,
+#employeeTable td.align-middle,
+#departmentTable th.align-middle,
+#departmentTable td.align-middle {
+    vertical-align: middle !important;
+}

@@ -1,0 +1,710 @@
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\appsettings.json
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\TalentTrack Pro.staticwebassets.runtime.json
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\TalentTrack Pro.staticwebassets.endpoints.json
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\TalentTrack Pro.exe
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\TalentTrack Pro.deps.json
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\TalentTrack Pro.runtimeconfig.json
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\TalentTrack Pro.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\TalentTrack Pro.pdb
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Azure.Core.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Azure.Identity.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Humanizer.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.AspNetCore.Razor.Language.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.Build.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.CodeAnalysis.Elfie.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.CodeAnalysis.Features.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.CodeAnalysis.Razor.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.DiaSymReader.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.DotNet.Scaffolding.Shared.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.NET.StringTools.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.VisualStudio.SolutionPersistence.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\dotnet-aspnet-codegenerator-design.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Mono.TextTemplating.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\NuGet.Common.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\NuGet.Configuration.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\NuGet.DependencyResolver.Core.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\NuGet.Frameworks.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\NuGet.LibraryModel.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\NuGet.Packaging.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\NuGet.ProjectModel.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\NuGet.Protocol.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\NuGet.Versioning.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\System.ClientModel.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\System.CodeDom.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\System.Composition.Convention.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\System.Composition.Hosting.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\System.Composition.Runtime.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\System.Composition.TypedParts.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\System.Memory.Data.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\System.Reflection.MetadataLoadContext.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\af\Humanizer.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ar\Humanizer.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\az\Humanizer.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\bg\Humanizer.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\bn-BD\Humanizer.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\cs\Humanizer.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\da\Humanizer.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\de\Humanizer.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\el\Humanizer.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\es\Humanizer.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\fa\Humanizer.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\fi-FI\Humanizer.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\fr\Humanizer.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\fr-BE\Humanizer.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\he\Humanizer.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\hr\Humanizer.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\hu\Humanizer.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\hy\Humanizer.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\id\Humanizer.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\is\Humanizer.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\it\Humanizer.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ja\Humanizer.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ko-KR\Humanizer.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ku\Humanizer.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\lv\Humanizer.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ms-MY\Humanizer.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\mt\Humanizer.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\nb\Humanizer.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\nb-NO\Humanizer.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\nl\Humanizer.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\pl\Humanizer.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\pt\Humanizer.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ro\Humanizer.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ru\Humanizer.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\sk\Humanizer.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\sl\Humanizer.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\sr\Humanizer.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\sr-Latn\Humanizer.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\sv\Humanizer.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\th-TH\Humanizer.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\tr\Humanizer.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\uk\Humanizer.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\uz-Cyrl-UZ\Humanizer.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\uz-Latn-UZ\Humanizer.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\vi\Humanizer.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\zh-CN\Humanizer.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\zh-Hans\Humanizer.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\zh-Hant\Humanizer.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\TalentTrack Pro.csproj.AssemblyReference.cache
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\TalentTrack Pro.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\TalentTrack Pro.AssemblyInfoInputs.cache
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\TalentTrack Pro.AssemblyInfo.cs
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\TalentTrack Pro.csproj.CoreCompileInputs.cache
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\TalentTrack Pro.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\TalentTrack Pro.RazorAssemblyInfo.cache
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\TalentTrack Pro.RazorAssemblyInfo.cs
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\scopedcss\bundle\TalentTrack Pro.styles.css
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\scopedcss\projectbundle\TalentTrack Pro.bundle.scp.css
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\1zhc3dlmlp-{0}-nd2r73abuc-nd2r73abuc.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\g83adnxaq1-{0}-9e26n3k3cb-9e26n3k3cb.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\70d1swtyan-{0}-wu31spjdoy-wu31spjdoy.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\34lj6nki9q-{0}-fldl9t90x9-fldl9t90x9.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\0a6rvq1o7k-{0}-bsi8t178kl-bsi8t178kl.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\fctjhkmrov-{0}-sxu19ojfl3-sxu19ojfl3.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\kxp98m6tju-{0}-xnss91te5t-xnss91te5t.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\kjxazubrgv-{0}-fr7q2aak1r-fr7q2aak1r.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\qpyagq8swl-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\aj58pn0n6f-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\oid10r8zqf-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\gn077diu3y-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\eylveap0jq-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\fdczldk0vy-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\mkcg7aau5a-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\80uu8eq1g0-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\831lv0pu02-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\j8jtxbyz4y-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\8leaut3snw-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\8idm898jz4-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\bahl3bz2n2-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\mjo4w8ktqb-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\d70tydkir0-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\8u99xzimyw-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\suay87bg7h-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\swu3fe3ay2-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\f2wlxvry39-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\85s3aurfb3-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\9noq9qbhjm-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\qkb1idwkny-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\mi2q8r16ov-{0}-06098lyss8-06098lyss8.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\lplfgyle8r-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\wj0csflk8s-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\iojpxiubi3-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\64ect7kc78-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\o2ishc32eq-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\2cjktqtlll-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\o1yjhran6v-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\jivbppjb4w-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\v2gdw32p2x-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\2t5jqxakvl-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\8nbjr7jygw-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\2zm6xuwnfo-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\d254gpuegg-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\l7r6vcgmg9-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\fxwum4d1ek-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\121nm4gd3d-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\ybvabxot8d-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\99fu59t2ov-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\k3xvwf3upz-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\lk8xxwifav-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\g1tg9dmy9z-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\tefcqk9w2q-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\r7nxx8k24g-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\n3ecbkpkpb-{0}-l3n5xuwxn8-l3n5xuwxn8.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\h53ixcb4fu-{0}-ilo7uva0vt-ilo7uva0vt.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\eezc8j68vr-{0}-qlccset4i1-qlccset4i1.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\49aak02fk9-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\s911evonku-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\i1zs0a8b6h-{0}-xzw0cte36n-xzw0cte36n.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\lbo2y9e3g4-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\cksqx13j02-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\2w72atbgc5-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\hrh2hepvnj-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\ut14w56hoh-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\lplf9l3gkn-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\0uv735m1ec-{0}-jfsiqqwiad-jfsiqqwiad.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\ur1lm475wq-{0}-s19rzp7qsz-s19rzp7qsz.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\2g71hh9t1o-{0}-s19rzp7qsz-s19rzp7qsz.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\TalentTr.C7C968BA.Up2Date
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\TalentTrack Pro.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\refint\TalentTrack Pro.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\TalentTrack Pro.pdb
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\TalentTrack Pro.genruntimeconfig.cache
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\ref\TalentTrack Pro.dll
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\v51exg0xny-{0}-kzu00kil8b-kzu00kil8b.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\8k2j3gjghm-{0}-i2i4mxq2xt-i2i4mxq2xt.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\unwuvoxqqq-{0}-owajwucbos-owajwucbos.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\3h0hvrmnf2-{0}-774krco8tl-774krco8tl.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\vadt4cbfch-{0}-yjgaicknhi-yjgaicknhi.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\thpp7qiuor-{0}-hfut7dwos8-hfut7dwos8.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\mpmt00ttip-{0}-huru2elhvq-huru2elhvq.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\rvsk9tud3a-{0}-0nd7tikz0d-0nd7tikz0d.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\c7u0hm911e-{0}-d1bpnruf5z-d1bpnruf5z.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\9xd3da4z55-{0}-4ywrjgavxh-4ywrjgavxh.gz
+C:\Users\Dell G15\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\cvk2dhgecq-{0}-su4il7rzkr-su4il7rzkr.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\TalentTrack Pro.staticwebassets.endpoints.json
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\appsettings.json
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\TalentTrack Pro.staticwebassets.runtime.json
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\TalentTrack Pro.exe
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\TalentTrack Pro.deps.json
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\TalentTrack Pro.runtimeconfig.json
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\TalentTrack Pro.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\TalentTrack Pro.pdb
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Azure.Core.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Azure.Identity.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Humanizer.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.AspNetCore.Razor.Language.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.Build.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.CodeAnalysis.Elfie.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.CodeAnalysis.Features.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.CodeAnalysis.Razor.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.DiaSymReader.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.DotNet.Scaffolding.Shared.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.NET.StringTools.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.VisualStudio.SolutionPersistence.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\dotnet-aspnet-codegenerator-design.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Mono.TextTemplating.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\NuGet.Common.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\NuGet.Configuration.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\NuGet.DependencyResolver.Core.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\NuGet.Frameworks.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\NuGet.LibraryModel.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\NuGet.Packaging.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\NuGet.ProjectModel.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\NuGet.Protocol.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\NuGet.Versioning.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\System.ClientModel.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\System.CodeDom.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\System.Composition.Convention.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\System.Composition.Hosting.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\System.Composition.Runtime.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\System.Composition.TypedParts.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\System.Memory.Data.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\System.Reflection.MetadataLoadContext.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\af\Humanizer.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ar\Humanizer.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\az\Humanizer.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\bg\Humanizer.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\bn-BD\Humanizer.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\cs\Humanizer.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\da\Humanizer.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\de\Humanizer.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\el\Humanizer.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\es\Humanizer.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\fa\Humanizer.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\fi-FI\Humanizer.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\fr\Humanizer.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\fr-BE\Humanizer.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\he\Humanizer.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\hr\Humanizer.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\hu\Humanizer.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\hy\Humanizer.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\id\Humanizer.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\is\Humanizer.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\it\Humanizer.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ja\Humanizer.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ko-KR\Humanizer.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ku\Humanizer.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\lv\Humanizer.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ms-MY\Humanizer.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\mt\Humanizer.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\nb\Humanizer.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\nb-NO\Humanizer.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\nl\Humanizer.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\pl\Humanizer.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\pt\Humanizer.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ro\Humanizer.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ru\Humanizer.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\sk\Humanizer.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\sl\Humanizer.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\sr\Humanizer.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\sr-Latn\Humanizer.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\sv\Humanizer.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\th-TH\Humanizer.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\tr\Humanizer.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\uk\Humanizer.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\uz-Cyrl-UZ\Humanizer.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\uz-Latn-UZ\Humanizer.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\vi\Humanizer.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\zh-CN\Humanizer.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\zh-Hans\Humanizer.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\zh-Hant\Humanizer.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\TalentTrack Pro.csproj.AssemblyReference.cache
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\TalentTrack Pro.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\TalentTrack Pro.AssemblyInfoInputs.cache
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\TalentTrack Pro.AssemblyInfo.cs
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\TalentTrack Pro.csproj.CoreCompileInputs.cache
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\TalentTrack Pro.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\TalentTrack Pro.RazorAssemblyInfo.cache
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\TalentTrack Pro.RazorAssemblyInfo.cs
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\scopedcss\bundle\TalentTrack Pro.styles.css
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\scopedcss\projectbundle\TalentTrack Pro.bundle.scp.css
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\g83adnxaq1-{0}-9e26n3k3cb-9e26n3k3cb.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\rvsk9tud3a-{0}-0nd7tikz0d-0nd7tikz0d.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\70d1swtyan-{0}-wu31spjdoy-wu31spjdoy.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\c7u0hm911e-{0}-d1bpnruf5z-d1bpnruf5z.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\34lj6nki9q-{0}-fldl9t90x9-fldl9t90x9.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\v51exg0xny-{0}-kzu00kil8b-kzu00kil8b.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\8k2j3gjghm-{0}-i2i4mxq2xt-i2i4mxq2xt.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\unwuvoxqqq-{0}-owajwucbos-owajwucbos.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\0a6rvq1o7k-{0}-bsi8t178kl-bsi8t178kl.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\fctjhkmrov-{0}-sxu19ojfl3-sxu19ojfl3.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\kxp98m6tju-{0}-xnss91te5t-xnss91te5t.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\3h0hvrmnf2-{0}-774krco8tl-774krco8tl.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\kjxazubrgv-{0}-fr7q2aak1r-fr7q2aak1r.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\qpyagq8swl-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\aj58pn0n6f-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\oid10r8zqf-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\gn077diu3y-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\eylveap0jq-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\fdczldk0vy-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\mkcg7aau5a-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\80uu8eq1g0-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\831lv0pu02-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\j8jtxbyz4y-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\8leaut3snw-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\8idm898jz4-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\bahl3bz2n2-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\mjo4w8ktqb-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\d70tydkir0-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\8u99xzimyw-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\suay87bg7h-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\swu3fe3ay2-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\f2wlxvry39-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\85s3aurfb3-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\9noq9qbhjm-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\qkb1idwkny-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\mi2q8r16ov-{0}-06098lyss8-06098lyss8.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\lplfgyle8r-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\wj0csflk8s-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\iojpxiubi3-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\64ect7kc78-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\o2ishc32eq-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\2cjktqtlll-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\o1yjhran6v-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\jivbppjb4w-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\v2gdw32p2x-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\2t5jqxakvl-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\8nbjr7jygw-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\2zm6xuwnfo-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\d254gpuegg-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\l7r6vcgmg9-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\fxwum4d1ek-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\121nm4gd3d-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\ybvabxot8d-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\99fu59t2ov-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\k3xvwf3upz-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\lk8xxwifav-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\g1tg9dmy9z-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\tefcqk9w2q-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\r7nxx8k24g-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\n3ecbkpkpb-{0}-l3n5xuwxn8-l3n5xuwxn8.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\h53ixcb4fu-{0}-ilo7uva0vt-ilo7uva0vt.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\eezc8j68vr-{0}-qlccset4i1-qlccset4i1.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\49aak02fk9-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\s911evonku-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\i1zs0a8b6h-{0}-xzw0cte36n-xzw0cte36n.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\lbo2y9e3g4-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\cksqx13j02-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\2w72atbgc5-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\hrh2hepvnj-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\ut14w56hoh-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\lplf9l3gkn-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\0uv735m1ec-{0}-jfsiqqwiad-jfsiqqwiad.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\ur1lm475wq-{0}-s19rzp7qsz-s19rzp7qsz.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\2g71hh9t1o-{0}-s19rzp7qsz-s19rzp7qsz.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\TalentTr.C7C968BA.Up2Date
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\TalentTrack Pro.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\refint\TalentTrack Pro.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\TalentTrack Pro.pdb
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\TalentTrack Pro.genruntimeconfig.cache
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\ref\TalentTrack Pro.dll
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\thpp7qiuor-{0}-ysol3lunq3-ysol3lunq3.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\9xd3da4z55-{0}-pofdr4c89d-pofdr4c89d.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\cvk2dhgecq-{0}-ro6sg1cpvo-ro6sg1cpvo.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\vadt4cbfch-{0}-pyhh9hry7e-pyhh9hry7e.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\1zhc3dlmlp-{0}-epm9l6qpdz-epm9l6qpdz.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\mpmt00ttip-{0}-rz145rp8l2-rz145rp8l2.gz

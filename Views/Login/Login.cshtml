@@ -1,0 +1,61 @@
+﻿@using TalentTrack_Pro.Models
+@model TalentTrack_Pro.Models.User
+@{
+    ViewData["Title"] = "Admin Login";
+	Layout = "~/Views/Shared/_AuthLayout.cshtml";
+}
+
+<div class="mx-auto my-auto">
+	<div class="form-container shadow-lg bg-white border-1 h-75 py-4 w-60 rounded-3 d-flex flex-column align-items-center " style="width:500px">
+		<h2>Admin Login</h2>
+		<div class="w-75">
+			@using (Html.BeginForm("Login", "Login", FormMethod.Post, new { id = "loginForm", @class = "w-100" }))
+			{
+				<div class="form-group mb-3 d-flex flex-column  gap-1">
+					<label asp-for="Email" class="w-10">Email<span class="text-danger">*</span></label>
+					@Html.TextBoxFor(m => m.Email, new { @class = "form-contol w-100 rounded-4 p-2", placeholder = "demo@gmail.com", oninput = "validateEmail()" })
+					<span id="emailError" class="text-danger">@Html.ValidationMessageFor(m => m.Email)</span>
+				</div>
+				<div class="form-group mb-3 d-flex flex-column gap-1">
+					<label asp-for="Password">Password<span class="text-danger">*</span></label>
+					@Html.PasswordFor(m => m.Password, new { @class = "form-contol w-100 rounded-4 p-2", placeholder = "Demo@123", oninput = "validatePassword()" })
+					<span id="passwordError" class="text-danger">@Html.ValidationMessageFor(m => m.Password)</span>
+				</div>
+				<div class="d-flex justify-content-center w-100">
+					<button type="submit" class="btn btn-success mx-auto w-50">Login</button>
+				</div>
+			}
+		</div>
+	</div>
+</div>
+
+<!-- Bootstrap Toast for Error Messages -->
+@if (ViewBag.Error != null)
+{
+    <div class="toast-container position-fixed top-0 end-0 p-3" style="z-index: 1080;">
+        <div id="errorToast" class="toast align-items-center text-white bg-danger border-0" role="alert" aria-live="assertive" aria-atomic="true" data-bs-delay="4000">
+            <div class="d-flex">
+                <div class="toast-body">
+                    ⚠️ <strong>@ViewBag.Error</strong>
+                </div>
+                <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+            </div>
+        </div>
+    </div>
+}
+
+@section Scripts {
+    @if (ViewBag.Error != null)
+    {
+        <script>
+            // Use setTimeout to ensure bootstrap JS is fully loaded
+            setTimeout(function () {
+                var toastEl = document.getElementById('errorToast');
+                if (toastEl && typeof bootstrap !== 'undefined') {
+                    var toast = new bootstrap.Toast(toastEl);
+                    toast.show();
+                }
+            }, 100);
+        </script>
+    }
+}

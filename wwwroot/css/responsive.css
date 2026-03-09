@@ -1,0 +1,413 @@
+/* ========================================
+   RESPONSIVE CONFIGURATION
+   Base: Desktop (1024px+)
+   Tablet: 1000-1023px
+   Mobile: <1000px
+======================================== */
+
+/* ========== BASE STYLES (1024px and above) ========== */
+.hamburger-btn {
+  display: none !important;
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 6px;
+  cursor: pointer;
+  padding: 6px;
+  z-index: 1040;
+  position: relative;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.hamburger-btn span {
+  display: block;
+  width: 24px;
+  height: 2px;
+  background-color: #ffffff;
+  margin: 4px 0;
+  border-radius: 4px;
+  transition: all 0.3s ease-in-out;
+}
+
+.hamburger-btn:hover span {
+  background-color: #e0e0e0;
+}
+
+.navbar-responsive {
+  height: 60px !important;
+}
+
+.navbar-logo {
+  display: block !important;
+}
+
+.navbar-title {
+  display: block !important;
+}
+
+.navbar-username {
+  display: inline !important;
+}
+
+.navbar-logout {
+  display: inline !important;
+}
+
+.sidebar {
+  width: 240px !important;
+  transform: translateX(0) !important;
+  position: fixed;
+  left: 0;
+  top: 60px;
+  height: calc(100vh - 60px);
+  overflow-y: auto;
+  z-index: 1020;
+  transition: transform 0.3s ease, width 0.3s ease;
+}
+
+.sidebar-overlay {
+  display: none !important;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1010;
+}
+
+.main-wrapper {
+  margin-left: 240px !important;
+  margin-top: 60px !important;
+  transition: margin-left 0.3s ease;
+  padding-top: 15px !important;
+}
+
+/* Remove nav icons at desktop */
+.nav-item [data-label]::before {
+  content: none !important;
+}
+
+/* ========== TABLET BREAKPOINT (1000px - 1023px) ========== */
+@media (max-width: 1023px) {
+  .hamburger-btn {
+    display: flex !important;
+  }
+
+  .navbar-logo {
+    display: block !important;
+  }
+
+  .navbar-title {
+    display: block !important;
+  }
+
+  .sidebar {
+    width: 80px !important;
+    transform: translateX(0) !important;
+    display: block !important;
+  }
+
+  .main-wrapper {
+    margin-left: 80px !important;
+  }
+
+  /* Show emoji icons in sidebar */
+  .nav-item [data-label]::before {
+    content: attr(data-label) !important;
+    display: block !important;
+    font-size: 24px;
+    margin-bottom: 8px;
+    text-align: center;
+  }
+
+  .nav-item span {
+    display: none !important;
+  }
+
+  .nav-item {
+    text-align: center;
+    margin-bottom: 15px;
+  }
+
+  /* Hide logout text, center icon on tablet sidebar */
+  .log-out .logout-text {
+    display: none !important;
+  }
+
+  .log-out {
+    justify-content: center !important;
+    padding: 12px 0 !important;
+  }
+
+  .log-out img {
+    margin: 0 auto;
+  }
+}
+
+/* ========== MOBILE BREAKPOINT (<1000px) ========== */
+@media (max-width: 999px) {
+  .hamburger-btn {
+    display: flex !important;
+    margin-right: 10px !important;
+  }
+
+  .navbar-logo {
+    display: block !important;
+  }
+
+  .navbar-title {
+    display: none !important;
+  }
+
+  .navbar-brand-section {
+    flex: 1 !important;
+    justify-content: flex-start !important;
+    padding-left: 10px !important;
+  }
+
+  .navbar-username {
+    display: none !important;
+  }
+
+  .navbar-logout {
+    font-size: 12px !important;
+  }
+
+  .sidebar {
+    width: 230px !important;
+    transform: translateX(-100%) !important;
+    display: block !important;
+    visibility: visible !important;
+  }
+
+  .sidebar.active {
+    transform: translateX(0) !important;
+  }
+
+  .sidebar-overlay {
+    display: none !important;
+  }
+
+  .sidebar-overlay.active {
+    display: block !important;
+  }
+
+  .main-wrapper {
+    margin-left: 0 !important;
+    margin-top: 60px !important;
+    padding-left: 10px !important;
+    padding-right: 10px !important;
+  }
+
+  /* Show text labels in sidebar drawer */
+  .nav-item [data-label]::before {
+    content: none !important;
+  }
+
+  .nav-item span {
+    display: inline !important;
+  }
+
+  /* Show logout text on mobile sidebar drawer */
+  .log-out .logout-text {
+    display: inline !important;
+  }
+
+  .log-out {
+    justify-content: flex-start !important;
+    padding: 15px 20px !important;
+    gap: 12px !important;
+    width: max-content !important;
+  }
+}
+
+/* ========== SMALL MOBILE (<768px) ========== */
+@media (max-width: 767px) {
+  .hamburger-btn {
+    display: flex !important;
+    padding: 8px !important;
+  }
+
+  .hamburger-btn span {
+    width: 22px;
+    height: 2.5px;
+    margin: 4px 0;
+  }
+
+  .navbar-responsive {
+    padding-left: 8px !important;
+    padding-right: 8px !important;
+  }
+
+  .navbar-info-section {
+    gap: 10px !important;
+  }
+
+  .sidebar {
+    width: 100% !important;
+    max-width: 280px !important;
+  }
+
+  .main-wrapper {
+    padding: 10px !important;
+    margin-left: 0 !important;
+    margin-top: 60px !important;
+  }
+
+  .container-fluid {
+    padding: 0 !important;
+  }
+
+  .nav-item {
+    margin-bottom: 12px;
+  }
+
+  /* Force logout button to align exactly like nav items on small mobile */
+  .log-out {
+    justify-content: flex-start !important;
+    padding: 10px 15px !important;
+    gap: 8px !important;
+    margin-left: 0 !important;
+    width: max-content !important;
+  }
+}
+
+/* ========== EXTRA SMALL (<600px) ========== */
+@media (max-width: 599px) {
+  .navbar-responsive {
+    height: 55px !important;
+  }
+
+  .main-wrapper {
+    margin-top: 55px !important;
+  }
+
+  .sidebar {
+    top: 55px !important;
+  }
+
+  .hamburger-btn span {
+    width: 20px;
+    height: 2px;
+    margin: 3px 0;
+  }
+}
+
+/* ========== UTILITY CLASSES ========== */
+.sidebar-toggle-active .sidebar {
+  transform: translateX(0) !important;
+}
+
+.text-truncate-sidebar {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Ensure header stays on top */
+header,
+nav {
+  z-index: 1030;
+  position: relative;
+}
+
+@media (min-width: 1024px) {
+  .navbar-responsive {
+    /* Full width header instead of calc width */
+    width: 100% !important;
+    margin-left: 0 !important;
+  }
+}
+
+@media (min-width: 1000px) and (max-width: 1023px) {
+  .navbar-responsive {
+    /* Full width header */
+    width: 100% !important;
+    margin-left: 0 !important;
+  }
+}
+
+/* Scrollbar styling for sidebar */
+.sidebar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.sidebar::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 3px;
+}
+
+.sidebar::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.5);
+}
+
+/* Navbar responsive adjustments */
+.navbar-responsive {
+  height: 60px;
+  padding: 0 !important;
+}
+
+.navbar-responsive .hamburger-btn {
+  margin-left: 5px !important;
+}
+
+.navbar-responsive .navbar-brand-section {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding-left: 20px;
+  gap: 12px;
+}
+
+.navbar-responsive .navbar-info-section {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-shrink: 0;
+}
+
+/* Card responsive sizing */
+.detail-box {
+  height: 100%;
+  min-height: 150px;
+}
+
+.layout-container {
+  padding-top: 10px;
+}
+
+.box-container {
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+@media (max-width: 767px) {
+  .detail-box {
+    min-height: 120px;
+    padding: 15px !important;
+  }
+
+  .detail-box h2 {
+    font-size: 1rem !important;
+  }
+
+  .detail-box span {
+    font-size: 1.5rem !important;
+  }
+
+  .detail-box img {
+    width: 40px !important;
+    height: 40px !important;
+  }
+
+  .layout-container {
+    padding-top: 5px;
+  }
+}

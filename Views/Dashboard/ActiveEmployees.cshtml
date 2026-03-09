@@ -1,0 +1,103 @@
+@model List<TalentTrack_Pro.Models.EmployeeViewModel>;
+@{
+    ViewData["Title"] = "Active Employees";
+}
+
+<link rel="stylesheet" href="https://cdn.datatables.net/1.13.6/css/dataTables.bootstrap5.min.css" />
+<link rel="stylesheet" href="~/css/datatable.css" />
+
+<section>
+    <div class="layout-container mb-10">
+        <div class="d-flex justify-content-between w-100">
+            <h4 class="mb-3">Active Employees</h4>
+        </div>
+
+        <!-- DataTable -->
+        <div class="card shadow employee-table-card mt-3">
+            <div class="card-body p-0">
+                <div class="table-responsive">
+                    <table id="activeEmployeeTable" class="table mb-0" style="width:100%">
+                        <thead>
+                            <tr>
+                                <th class="text-center align-middle">#</th>
+                                <th class="text-center align-middle">First Name</th>
+                                <th class="text-center align-middle">Last Name</th>
+                                <th class="text-center align-middle">Email</th>
+                                <th class="text-center align-middle">Phone</th>
+                                <th class="text-center align-middle">Department</th>
+                                <th class="text-center align-middle">State</th>
+                                <th class="text-center align-middle">City</th>
+                                <th class="text-center align-middle">Skill</th>
+                                <th class="text-center align-middle">Join Date</th>
+                                <th class="text-center align-middle">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @if (Model != null && Model.Any())
+                            {
+                                int i = 1;
+                                foreach (var emp in Model)
+                                {
+                                    <tr>
+                                        <td class="text-center align-middle">@i</td>
+                                        <td class="text-center align-middle">@emp.FirstName</td>
+                                        <td class="text-center align-middle">@emp.LastName</td>
+                                        <td class="text-center align-middle">@emp.Email</td>
+                                        <td class="text-center align-middle">@emp.PhoneNumber</td>
+                                        <td class="text-center align-middle">@emp.DepartmentName</td>
+                                        <td class="text-center align-middle">@emp.StateName</td>
+                                        <td class="text-center align-middle">@emp.CityName</td>
+                                        <td class="text-center align-middle">
+                                            <span class="truncate-cell" data-bs-toggle="tooltip" data-bs-placement="top" title="@emp.SkillName">
+                                                @emp.SkillName
+                                            </span>
+                                        </td>
+                                        <td class="text-center align-middle">@emp.JoinDate.ToString("dd-MM-yyyy")</td>
+                                        <td class="text-center align-middle">
+                                            <span class="badge bg-success">Active</span>
+                                        </td>
+                                    </tr>
+                                    i++;
+                                }
+                            }
+                            else
+                            {
+                                <tr>
+                                    <td colspan="11" class="text-center text-muted align-middle">No active employees found.</td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+@section Scripts {
+    <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+    <script src="https://cdn.datatables.net/1.13.6/js/dataTables.bootstrap5.min.js"></script>
+    <script src="~/js/datatable.js"></script>
+    <script>
+        $(document).ready(function() {
+            $('#activeEmployeeTable').DataTable({
+                "scrollX": true,
+                "autoWidth": false,
+                "pageLength": 10,
+                "ordering": true,
+                "info": true,
+                "lengthChange": true,
+                "searching": true,
+                "language": {
+                    "search": "Filter records:"
+                },
+                "drawCallback": function(settings) {
+                    var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'));
+                    var tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
+                        return new bootstrap.Tooltip(tooltipTriggerEl);
+                    });
+                }
+            });
+        });
+    </script>
+}

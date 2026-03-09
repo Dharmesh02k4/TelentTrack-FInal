@@ -1,0 +1,77 @@
+@model List<TalentTrack_Pro.Models.Department>;
+@{
+    ViewData["Title"] = "Active Departments";
+}
+
+<link rel="stylesheet" href="https://cdn.datatables.net/1.13.6/css/dataTables.bootstrap5.min.css" />
+<link rel="stylesheet" href="~/css/datatable.css" />
+
+<section>
+    <div class="layout-container mb-10">
+        <div class="d-flex justify-content-between w-100">
+            <h4 class="mb-3">Active Departments</h4>
+        </div>
+
+        <!-- DataTable -->
+        <div class="card shadow employee-table-card mt-3">
+            <div class="card-body p-0">
+                <div class="table-responsive">
+                    <table id="activeDepartmentTable" class="table mb-0" style="width:100%">
+                        <thead>
+                            <tr>
+                                <th class="text-center align-middle">#</th>
+                                <th class="text-center align-middle">Department Name</th>
+                                <th class="text-center align-middle">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @if (Model != null && Model.Any())
+                            {
+                                int i = 1;
+                                foreach (var dept in Model)
+                                {
+                                    <tr>
+                                        <td class="text-center align-middle">@i</td>
+                                        <td class="text-center align-middle">@dept.DepartmentName</td>
+                                        <td class="text-center align-middle">
+                                            <span class="badge bg-success">Active</span>
+                                        </td>
+                                    </tr>
+                                    i++;
+                                }
+                            }
+                            else
+                            {
+                                <tr>
+                                    <td colspan="3" class="text-center text-muted align-middle">No active departments found.</td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+@section Scripts {
+    <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+    <script src="https://cdn.datatables.net/1.13.6/js/dataTables.bootstrap5.min.js"></script>
+    <script src="~/js/datatable.js"></script>
+    <script>
+        $(document).ready(function() {
+            $('#activeDepartmentTable').DataTable({
+                "scrollX": true,
+                "autoWidth": false,
+                "pageLength": 10,
+                "ordering": true,
+                "info": true,
+                "lengthChange": true,
+                "searching": true,
+                "language": {
+                    "search": "Filter records:"
+                }
+            });
+        });
+    </script>
+}

@@ -1,0 +1,53 @@
+﻿@{
+    var currentAction = ViewContext.RouteData.Values["action"]?.ToString() ?? "Home";
+}
+<div class="sidebar bg-primary text-white p-3" id="sidebar">
+
+    <div class="d-flex flex-column justify-content-between h-100">
+
+        <ul class="nav flex-column">
+
+            <li class="nav-item mb-2">
+                <a asp-controller="Dashboard" asp-action="Home" class="nav-link text-white d-flex align-items-center gap-2 @(currentAction == "Home" ? "active-tab" : "")" style="padding: 10px 15px;">
+                    <img src="/images/sidebar_icons/dashboard.svg" alt="dashboard" width="24" height="24" />
+                    <span>Dashboard</span>
+                </a>
+            </li>
+
+            <li class="nav-item mb-2">
+                <a asp-controller="Dashboard" asp-action="Employee" class="nav-link text-white d-flex align-items-center gap-2 @(currentAction == "Employee" ? "active-tab" : "")" style="padding: 10px 15px;">
+                    <img src="/images/sidebar_icons/employees.svg" alt="employees" width="24" height="24" />
+                    <span>Employees</span>
+                </a>
+            </li>
+
+            <li class="nav-item mb-2">
+                <a asp-controller="Dashboard" asp-action="ActiveEmployees" class="nav-link text-white d-flex align-items-center gap-2 @(currentAction == "ActiveEmployees" ? "active-tab" : "")" style="padding: 10px 15px;">
+                    <img src="/images/sidebar_icons/employees.svg" alt="active employees" width="24" height="24" />
+                    <span>Active Employees</span>
+                </a>
+            </li>
+
+            <li class="nav-item mb-2">
+                <a asp-controller="Dashboard" asp-action="Department" class="nav-link text-white d-flex align-items-center gap-2 @(currentAction == "Department" ? "active-tab" : "")" style="padding: 10px 15px;">
+                    <img src="/images/sidebar_icons/department.svg" alt="department" width="24" height="24" />
+                    <span>Departments</span>
+                </a>
+            </li>
+
+            <li class="nav-item mb-2">
+                <a asp-controller="Dashboard" asp-action="ActiveDepartments" class="nav-link text-white d-flex align-items-center gap-2 @(currentAction == "ActiveDepartments" ? "active-tab" : "")" style="padding: 10px 15px;">
+                    <img src="/images/sidebar_icons/department.svg" alt="active departments" width="24" height="24" />
+                    <span>Active Departments</span>
+                </a>
+            </li>
+
+        </ul>
+
+        <a asp-controller="Login" asp-action="Logout" class="text-white d-flex align-items-center gap-2 log-out mb-3 pb-2" style="text-decoration: none;">
+            <img src="/images/logout.svg" alt="logout" width="26" height="26" />
+            <span class="logout-text">Logout</span>
+        </a>
+    </div>
+
+</div>
