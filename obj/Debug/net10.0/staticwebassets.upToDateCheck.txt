@@ -1,4 +1,7 @@
+wwwroot\css\datatable.css
 wwwroot\css\employee-modal.css
+wwwroot\css\responsive.css
+wwwroot\css\site.css
 wwwroot\favicon.ico
 wwwroot\images\delete.svg
 wwwroot\images\department.svg
@@ -13,6 +16,7 @@ wwwroot\images\user.png
 wwwroot\images\users-blue.svg
 wwwroot\images\users.svg
 wwwroot\js\addemployee.js
+wwwroot\js\datatable.js
 wwwroot\js\login-validation.js
 wwwroot\js\responsive.js
 wwwroot\js\site.js
@@ -76,10 +80,7 @@ wwwroot\lib\jquery\dist\jquery.slim.js
 wwwroot\lib\jquery\dist\jquery.slim.min.js
 wwwroot\lib\jquery\dist\jquery.slim.min.map
 wwwroot\lib\jquery\LICENSE.txt
-wwwroot\css\datatable.css
-wwwroot\css\responsive.css
-wwwroot\css\site.css
-wwwroot\js\datatable.js
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\wwwroot\css\datatable.css
 C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\wwwroot\css\employee-modal.css
 C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\wwwroot\favicon.ico
 C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\wwwroot\images\delete.svg
@@ -92,6 +93,7 @@ C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\Ta
 C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\wwwroot\images\users-blue.svg
 C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\wwwroot\images\users.svg
 C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\wwwroot\js\addemployee.js
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\wwwroot\js\datatable.js
 C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\wwwroot\js\login-validation.js
 C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\wwwroot\js\responsive.js
 C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\wwwroot\js\site.js
@@ -154,7 +156,5 @@ C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\Ta
 C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\wwwroot\lib\jquery\dist\jquery.slim.min.js
 C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\wwwroot\lib\jquery\dist\jquery.slim.min.map
 C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\wwwroot\lib\jquery\LICENSE.txt
-C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\wwwroot\css\datatable.css
 C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\wwwroot\css\responsive.css
 C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\wwwroot\css\site.css
-C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\wwwroot\js\datatable.js

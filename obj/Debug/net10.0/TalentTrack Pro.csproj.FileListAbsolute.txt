@@ -705,6 +705,6 @@ C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\Ta
 C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\thpp7qiuor-{0}-ysol3lunq3-ysol3lunq3.gz
 C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\9xd3da4z55-{0}-pofdr4c89d-pofdr4c89d.gz
 C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\cvk2dhgecq-{0}-ro6sg1cpvo-ro6sg1cpvo.gz
-C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\vadt4cbfch-{0}-pyhh9hry7e-pyhh9hry7e.gz
-C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\1zhc3dlmlp-{0}-epm9l6qpdz-epm9l6qpdz.gz
 C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\mpmt00ttip-{0}-rz145rp8l2-rz145rp8l2.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\vadt4cbfch-{0}-91u5e29v59-91u5e29v59.gz
+C:\Users\brqtsix1651\source\repos\TelentTech-Pro-master\TelentTech-Pro-master\TalentTrack Pro\obj\Debug\net10.0\compressed\1zhc3dlmlp-{0}-oyvv1q0qdc-oyvv1q0qdc.gz

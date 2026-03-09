@@ -12,6 +12,25 @@
             <h4 class="mb-3">Active Employees</h4>
         </div>
 
+        <!-- Filters -->
+        <div class="row mb-3 align-items-center">
+            <div class="col-md-6">
+                <select id="filterDepartment" class="form-select">
+                    <option value="">All Departments</option>
+                    @if (ViewBag.Departments != null)
+                    {
+                        foreach (var dept in ViewBag.Departments)
+                        {
+                            <option value="@dept.DepartmentName">@dept.DepartmentName</option>
+                        }
+                    }
+                </select>
+            </div>
+            <div class="col-md-6 mt-2 mt-md-0">
+                <button id="resetFilters" class="btn btn-secondary w-100">Reset Filters</button>
+            </div>
+        </div>
+
         <!-- DataTable -->
         <div class="card shadow employee-table-card mt-3">
             <div class="card-body p-0">
@@ -80,7 +99,7 @@
     <script src="~/js/datatable.js"></script>
     <script>
         $(document).ready(function() {
-            $('#activeEmployeeTable').DataTable({
+            var activeEmpTable = $('#activeEmployeeTable').DataTable({
                 "scrollX": true,
                 "autoWidth": false,
                 "pageLength": 10,
@@ -97,6 +116,15 @@
                         return new bootstrap.Tooltip(tooltipTriggerEl);
                     });
                 }
+            });
+
+            $('#filterDepartment').on('change', function () {
+                activeEmpTable.column(5).search(this.value).draw();
+            });
+
+            $('#resetFilters').on('click', function () {
+                $('#filterDepartment').val('');
+                activeEmpTable.search('').columns().search('').draw();
             });
         });
     </script>

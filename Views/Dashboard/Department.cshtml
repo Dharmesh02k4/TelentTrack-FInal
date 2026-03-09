@@ -31,6 +31,20 @@
             <button class="btn btn-outline-primary" onclick="openDepartmentModal()">+ Add Department</button>
         </div>
 
+        <!-- Filters -->
+        <div class="row mb-3 align-items-center">
+            <div class="col-md-6">
+                <select id="filterStatus" class="form-select">
+                    <option value="">All Statuses</option>
+                    <option value="Active">Active</option>
+                    <option value="Inactive">Inactive</option>
+                </select>
+            </div>
+            <div class="col-md-6 mt-2 mt-md-0">
+                <button id="resetFilters" class="btn btn-secondary w-100">Reset Filters</button>
+            </div>
+        </div>
+
         <!-- DataTable -->
         <div class="card shadow employee-table-card mt-3">
             <div class="card-body p-0">
@@ -103,13 +117,23 @@
     <script>
         // DataTable init
         $(document).ready(function() {
-            $('#departmentTable').DataTable({
+            var deptTable = $('#departmentTable').DataTable({
                 "pageLength": 10,
                 "ordering": true,
                 "info": true,
                 "lengthChange": true,
                 "searching": true,
                 "language": { "search": "Filter records:" }
+            });
+
+            $('#filterStatus').on('change', function () {
+                var val = $.fn.dataTable.util.escapeRegex($(this).val());
+                deptTable.column(2).search(val ? '^' + val + '$' : '', true, false).draw();
+            });
+
+            $('#resetFilters').on('click', function () {
+                $('#filterStatus').val('');
+                deptTable.search('').columns().search('').draw();
             });
 
             // Auto-dismiss alerts
